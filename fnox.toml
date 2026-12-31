@@ -1,0 +1,13 @@
+#:schema https://fnox.jdx.dev/schema.json
+# B2 application key for the historical-maps bucket, used by DVC's S3 remote.
+# Values are age ciphertext for the recipient below; the identity stays in
+# ~/.config/fnox/age.txt and is never committed. Replace with: fnox set KEY
+default_provider = "age"
+
+[providers.age]
+type = "age"
+recipients = ["age1xh9q69q9fjurs7d296ctj7j0nu62psz7h79u3vx089veyzwxzalslm8ux4"]
+
+[secrets]
+AWS_ACCESS_KEY_ID= { provider = "age", value = "YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA3ZDRDajlyOHNMUWdnZU1aZlk2TnFKMHhjcUFNeHJlSFROZk40NFpOMzBvClA1UGplbnBZTUpHdGNFb0lMQzZWbGVIblc1MUprOHlRcmVqKzF6dFgxVG8KLT4gZWZ5MzwiLC1ncmVhc2UgfjRGSkA5ZgptbVZOaXU3TDBtdCtyQSsxRldPNzdDVC96WlNvTU1kTWZ6L2VaNE1iWWtaTDNXQ0lUS3VzcUd6RQotLS0gOGdWV2VaUGgyUjFYU25LOFVQbmxyYlJzeXRtU2Z3Y3RQT0JtaER0VlZ3QQqxmBHsNdEGSONuW6d3vqcjXenZI2byejyP+KaN+uE4vkdyrLUm02k3//hn31Y9PkQP9V/KRYeLpJU=" }
+AWS_SECRET_ACCESS_KEY= { provider = "age", value = "YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBXclRDbElnS0JYeVRmcFlmVHZwUk16OXErejFLK29haVB5YStKUXNFT1hBCnFEamhjNmMzaUdHMmNaUWgvTGhvQUJxWVZZZTFMcFhhY2JQZzZSbHh5WmcKLT4gJlgmPS1ncmVhc2Ugb2AgRFcKZGorbGE2NndIVkNYcHFVekpZbXp4alVENFdGUjMwSlF1UEtLK1BVNk4wek5yNVlIK1NUcW1IcEZ0d0dLUGJxOApoYjVGMHRXK1V3ZVlUTy9BWGljY3NkbHdtVHArSzlqOQotLS0gN0gxK04vUy9OYy9xUXhVWDRmZi8vUFFKbXN5am1Tc21jelFTNEt0dFlsdwrgkgF8gSrwRy/GCyTG9xR8WDYeN1UnkADJ1PXy/lYRtSTaAk48otyYa3pzZNL2lma9JYkx+oMCf5ISWkt/4+M=" }
