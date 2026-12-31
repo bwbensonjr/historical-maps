@@ -1,0 +1,609 @@
+# Shared features read from the scans: one row per plate that draws the feature.
+# x, y are that plate's full-resolution scan pixels. Record rows with `pick`.
+point,plate,x,y
+# from seeds/gA.csv
+s9_10_hydrant_fifth_charles,9,4146,567
+s9_10_hydrant_fifth_charles,10,710,602
+s9_10_hydrant_fifth_bent,9,4248,903
+s9_10_hydrant_fifth_bent,10,700,954
+s9_10_hydrant_fifth_rogers_rr,9,4328,1237
+s9_10_hydrant_fifth_rogers_rr,10,678,1307
+s9_10_lotcorner_fifth_binney_ne,9,4448,1580
+s9_10_lotcorner_fifth_binney_ne,10,681,1663
+s9_10_lotcorner_fifth_munroe_ne,9,4557,1928
+s9_10_lotcorner_fifth_munroe_ne,10,678,2024
+s10_12_lotcorner_fifth_vine_se,10,702,315
+s10_12_lotcorner_fifth_vine_se,12,3265,3195
+s10_12_lotcorner_fourth_vine_sw,10,1274,307
+s10_12_lotcorner_fourth_vine_sw,12,3845,3192
+s10_12_lotcorner_fourth_vine_ne,10,1336,236
+s10_12_lotcorner_fourth_vine_ne,12,3907,3129
+s10_11_12_hydrant_third_vine_nw,10,1879,237
+s10_11_12_hydrant_third_vine_nw,12,4450,3136
+s10_11_12_hydrant_third_vine_nw,11,277,3154
+s10_11_lotcorner_third_vine_ne,10,1952,227
+s10_11_lotcorner_third_vine_ne,11,351,3144
+s10_11_hydrant_second_vine_nw,10,2399,242
+s10_11_hydrant_second_vine_nw,11,796,3155
+s10_11_hydrant_first_vine_nw,10,3039,234
+s10_11_hydrant_first_vine_nw,11,1425,3144
+s10_11_lotcorner_first_vine_sw,10,3032,312
+s10_11_lotcorner_first_vine_sw,11,1414,3222
+s11_12_hydrant_third_winter_e,12,4539,999
+s11_12_hydrant_third_winter_e,11,395,1042
+s11_12_hydrant_third_gore_ne,12,4556,1349
+s11_12_hydrant_third_gore_ne,11,409,1386
+s11_12_hydrant_third_cambridge_ne,12,4565,1666
+s11_12_hydrant_third_cambridge_ne,11,417,1698
+s11_12_lotcorner_third_otis_ne,12,4553,2033
+s11_12_lotcorner_third_otis_ne,11,399,2067
+s11_12_lotcorner_third_thorndike_ne,12,4554,2394
+s11_12_lotcorner_third_thorndike_ne,11,393,2421
+s9_12_lotcorner_thorndikefield_nw,9,2631,670
+s9_12_lotcorner_thorndikefield_nw,12,1802,3140
+s9_12_lotcorner_sixth_vine_nw,9,3340,440
+s9_12_lotcorner_sixth_vine_nw,12,2550,3132
+s9_12_hydrant_sixth_vine_ne,9,3417,425
+s9_12_hydrant_sixth_vine_ne,12,2627,3144
+s9_12_hydrant_fifth_vine_ne,9,4010,223
+s9_12_hydrant_fifth_vine_ne,12,3257,3121
+s12_13_hydrant_harding_porter_ne,12,345,968
+s12_13_hydrant_harding_porter_ne,13,4319,455
+s12_13_hydrant_harding_jefferson_se,12,355,1284
+s12_13_hydrant_harding_jefferson_se,13,4309,766
+s12_13_hydrant_harding_cambridge_nw,12,274,1668
+s12_13_hydrant_harding_cambridge_nw,13,4208,1135
+s12_13_lotcorner_harding_cambridge_ne,12,343,1658
+s12_13_lotcorner_harding_cambridge_ne,13,4269,1130
+s12_13_lotcorner_berkshire_marcella_ne,12,612,2083
+s12_13_lotcorner_berkshire_marcella_ne,13,4492,1574
+s9_12_13_lotcorner_berkshire_hardwick_ne,12,426,2944
+s9_12_13_lotcorner_berkshire_hardwick_ne,13,4245,2392
+s9_13_lotcorner_berkshire_york_nw,9,1250,1285
+s9_13_lotcorner_berkshire_york_nw,13,4090,2740
+s9_13_hydrant_berkshire_plymouth_nw,9,1260,1667
+s9_13_hydrant_berkshire_plymouth_nw,13,3958,3094
+s9_13_hydrant_webster_plymouth_n,9,766,1719
+s9_13_hydrant_webster_plymouth_n,13,3479,2944
+s7_9_hydrant_broadway_windsor_se,7,1211,290
+s7_9_hydrant_broadway_windsor_se,9,506,3149
+s7_9_hydrant_broadway_davis_se,7,2391,263
+s7_9_hydrant_broadway_davis_se,9,1690,3146
+s7_9_hydrant_broadway_164,7,3227,275
+s7_9_hydrant_broadway_164,9,2526,3137
+s7_9_hydrant_broadway_132,7,4119,299
+s7_9_hydrant_broadway_132,9,3423,3148
+s7_9_hydrant_broadway_112,7,4468,315
+s7_9_hydrant_broadway_112,9,3769,3157
+s1_9_hydrant_sixth_canal_sw,1,2114,259
+s1_9_hydrant_sixth_canal_sw,9,3926,2842
+s1_9_lotcorner_sixth_broadway_ne,1,1981,441
+s1_9_lotcorner_sixth_broadway_ne,9,3980,3071
+s1_9_lotcorner_sixth_broadway_nw,1,1936,383
+s1_9_lotcorner_sixth_broadway_nw,9,3909,3068
+s1_10_canalcorner_third_west_n,1,3073,1259
+s1_10_canalcorner_third_west_n,10,1084,3017
+s1_10_canalcorner_third_west_s,1,2972,1333
+s1_10_canalcorner_third_west_s,10,1042,3131
+s1_10_canalbank_step_north,1,3692,1753
+s1_10_canalbank_step_north,10,1879,3093
+s1_10_canalcorner_first_west_n,1,4668,2411
+s1_10_canalcorner_first_west_n,10,3026,3072
+s1_10_canalcorner_first_west_s,1,4588,2528
+s1_10_canalcorner_first_west_s,10,3025,3206
+# from seeds/gB.csv
+s1_2_corner_capnw,1,482,792
+s1_2_corner_capnw,2,4684,1047
+s1_2_corner_fieldnw,1,228,983
+s1_2_corner_fieldnw,2,4438,1240
+s1_2_corner_esplanade,1,320,2748
+s1_2_corner_esplanade,2,4500,3010
+s2_3_corner_fowler_1,2,336,1866
+s2_3_corner_fowler_1,3,4659,1874
+s2_3_corner_fowler_2,2,336,2200
+s2_3_corner_fowler_2,3,4660,2208
+s2_3_corner_fowler_3,2,336,2523
+s2_3_corner_fowler_3,3,4660,2531
+s2_3_corner_fowler_4,2,335,2757
+s2_3_corner_fowler_4,3,4660,2763
+s2_6_corner_lansdowne_pacific_w,2,237,312
+s2_6_corner_lansdowne_pacific_w,6,3707,2186
+s2_6_corner_lansdowne_pacific_e,2,271,381
+s2_6_corner_lansdowne_pacific_e,6,3781,2187
+s2_6_corner_pacific_albany,2,578,1023
+s2_6_corner_pacific_albany,6,4476,2195
+s2_6_hydrant_lansdowne,2,1243,206
+s2_6_hydrant_lansdowne,6,4101,1227
+s2_6_corner_lansdowne_cross,2,1575,230
+s2_6_corner_lansdowne_cross,6,4269,969
+s2_7_hydrant_massave_albany_w,2,2404,863
+s2_7_hydrant_massave_albany_w,7,2463,3244
+s2_7_hydrant_massave_albany_e,2,2493,776
+s2_7_hydrant_massave_albany_e,7,2461,3125
+s2_7_corner_massave_windsor,2,2251,307
+s2_7_corner_massave_windsor,7,1934,3037
+s2_7_hydrant_massave_windsor,2,2273,293
+s2_7_hydrant_massave_windsor,7,1938,3010
+s4_5_hydrant_putnam_w,4,1696,371
+s4_5_hydrant_putnam_w,5,1498,2877
+s4_5_hydrant_putnam_magazine,4,2545,317
+s4_5_hydrant_putnam_magazine,5,2354,2846
+s4_5_hydrant_putnam_brookline,4,4090,378
+s4_5_hydrant_putnam_brookline,5,3891,2899
+s4_5_hydrant_putnam_e,4,4646,376
+s4_5_hydrant_putnam_e,5,4450,2898
+s3_4_corner_sidney_chestnut,3,1631,1337
+s3_4_corner_sidney_chestnut,4,4648,820
+s3_4_corner_sidney_henry,3,1229,1555
+s3_4_corner_sidney_henry,4,4641,1268
+s3_4_hydrant_henry_sidney,3,1284,1603
+s3_4_hydrant_henry_sidney,4,4704,1253
+s4_5_hydrant_putnam_e,3,2011,1124
+s3_5_hydrant_sidney_allston,3,2480,876
+s3_5_hydrant_sidney_allston,5,4453,2356
+s3_5_corner_sidney_allston_s,3,2440,898
+s3_5_corner_sidney_allston_s,5,4462,2408
+s3_5_corner_sidney_dana,3,2771,722
+s3_5_corner_sidney_dana,5,4468,2016
+s3_5_corner_sidney_erie_s,3,3029,607
+s3_5_corner_sidney_erie_s,5,4477,1732
+s3_6_corner_wheelock_sidney_rail,3,3913,262
+s3_6_corner_wheelock_sidney_rail,6,3371,2698
+s3_6_corner_wheelock_sidney_far,3,3690,362
+s3_6_corner_wheelock_sidney_far,6,3355,2932
+s3_6_corner_wheelock_s,3,3826,635
+s3_6_corner_wheelock_s,6,3649,2940
+s3_6_corner_scully_s,3,4153,957
+s3_6_corner_scully_s,6,4085,2817
+s3_6_corner_bss_waverly,3,4195,822
+s3_6_corner_bss_waverly,6,3995,2717
+s5_6_hydrant_upton_pleasant,5,1721,680
+s5_6_hydrant_upton_pleasant,6,497,2610
+s5_6_hydrant_upton_magazine,5,2421,755
+s5_6_hydrant_upton_magazine,6,1208,2689
+s5_6_hydrant_decatur_mid,5,3445,741
+s5_6_hydrant_decatur_mid,6,2239,2636
+s5_6_hydrant_decatur_brookline,5,3847,761
+s5_6_hydrant_decatur_brookline,6,2629,2649
+s5_6_hydrant_emily,5,4192,992
+s5_6_hydrant_emily,6,2987,2887
+s6_7_hydrant_massave_lafayette,6,3223,379
+s6_7_hydrant_massave_lafayette,7,580,2747
+s6_7_hydrant_massave_w,6,3432,524
+s6_7_hydrant_massave_w,7,737,2926
+s6_7_hydrant_massave_mid,6,3677,525
+s6_7_hydrant_massave_mid,7,968,2971
+s6_7_hydrant_massave_e,6,3974,501
+s6_7_hydrant_massave_e,7,1250,3007
+# from seeds/gC.csv
+s6_8_hydrant_massave_water,6,2236,376
+s6_8_hydrant_massave_water,8,537,1564
+s6_8_hydrant_massave_no500,6,2509,492
+s6_8_hydrant_massave_no500,8,361,1792
+s14_15_hydrant_broadway_ellery,14,1133,3093
+s14_15_hydrant_broadway_ellery,15,877,308
+s14_15_corner_broadway_dana,14,1622,3198
+s14_15_corner_broadway_dana,15,1361,404
+s14_15_hydrant_broadway_antrim,14,3704,3082
+s14_15_hydrant_broadway_antrim,15,3428,306
+s8_14_15_hydrant_broadway_amory,8,2941,362
+s8_14_15_hydrant_broadway_amory,14,4472,3069
+s8_14_15_hydrant_broadway_amory,15,4192,307
+s8_14_hydrant_amory_summer,8,3685,372
+s8_14_hydrant_amory_summer,14,4468,2311
+s8_14_corner_amory_hampshire,8,4656,381
+s8_14_corner_amory_hampshire,14,4468,1347
+s8_15_corner_prospect_austin,8,1175,715
+s8_15_corner_prospect_austin,15,4575,2083
+s8_15_hydrant_prospect_harvard,8,2251,702
+s8_15_hydrant_prospect_harvard,15,4538,991
+s8_15_hydrant_prospect_broadway,8,2923,781
+s8_15_hydrant_prospect_broadway,15,4623,306
+s6_15_hydrant_massave_temple,6,896,404
+s6_15_hydrant_massave_temple,15,4125,2456
+s6_15_corner_pleasant_massave,6,565,505
+s6_15_corner_pleasant_massave,15,3777,2497
+s6_15_corner_pleasant_green,6,548,788
+s6_15_corner_pleasant_green,15,3712,2780
+s6_15_corner_pleasant_south,6,529,1123
+s6_15_corner_pleasant_south,15,3638,3104
+s6_15_16_hydrant_pleasant_franklin,6,592,1134
+s6_15_16_hydrant_pleasant_franklin,15,3698,3128
+s6_15_16_hydrant_pleasant_franklin,16,4623,2689
+s6_16_hydrant_pleasant_river,6,575,1878
+s6_16_hydrant_pleasant_river,16,3968,2994
+s6_16_park_apex,6,480,2170
+s6_16_park_apex,16,3660,3044
+s6_16_park_corner,6,422,2303
+s6_16_park_corner,16,3515,3044
+s5_16_hydrant_river_fairmont,5,889,1632
+s5_16_hydrant_river_fairmont,16,2081,2997
+s5_16_hydrant_river_rockwell,5,1040,1333
+s5_16_hydrant_river_rockwell,16,2404,2994
+s5_16_corner_river_laurel,5,1242,937
+s5_16_corner_river_laurel,16,2837,2977
+s5_16_hydrant_river_upton,5,1528,413
+s5_16_hydrant_river_upton,16,3427,2998
+s7_8_hydrant_columbia_washington,8,1448,2470
+s7_8_hydrant_columbia_washington,7,488,1635
+s7_8_hydrant_columbia_harvard,8,2325,2414
+s7_8_hydrant_columbia_harvard,7,419,763
+s7_8_hydrant_boardman_broadway,8,2770,2733
+s7_8_hydrant_boardman_broadway,7,740,304
+s8_13_hydrant_hampshire_norfolk,8,4324,1519
+s8_13_hydrant_hampshire_norfolk,13,1715,2096
+s13_14_hydrant_springfield_inman,13,469,841
+s13_14_hydrant_springfield_inman,14,3976,974
+s13_14_corner_inman_waite_bldg,13,483,953
+s13_14_corner_inman_waite_bldg,14,4034,1077
+s13_14_cityline_springfield,13,440,538
+s13_14_cityline_springfield,14,3843,703
+# from seeds/gD.csv
+s14_18_kerb_trowbridge_n_stub_nw,14,417,2167
+s14_18_kerb_trowbridge_n_stub_nw,18,4491,1092
+s14_18_kerb_trowbridge_n_stub_ne,14,477,2147
+s14_18_kerb_trowbridge_n_stub_ne,18,4550,1081
+s14_18_kerb_trowbridge_cambridge_sw,14,446,2257
+s14_18_kerb_trowbridge_cambridge_sw,18,4509,1187
+s14_15_18_kerb_trowbridge_broadway_ne,14,637,3099
+s14_15_18_kerb_trowbridge_broadway_ne,15,417,318
+s14_15_18_kerb_trowbridge_broadway_ne,18,4628,2023
+s14_15_18_kerb_trowbridge_broadway_se,14,641,3194
+s14_15_18_kerb_trowbridge_broadway_se,15,412,413
+s14_15_18_kerb_trowbridge_broadway_se,18,4620,2121
+s14_15_hydrant_trowbridge_broadway,14,631,3203
+s14_15_hydrant_trowbridge_broadway,15,398,425
+s15_17_18_kerb_trowbridge_harvard_ne,15,432,1339
+s15_17_18_kerb_trowbridge_harvard_ne,18,4532,3035
+s14_19_kerb_baldwin_cambridge_w,14,869,2018
+s14_19_kerb_baldwin_cambridge_w,19,4601,2227
+s14_19_hydrant_cambridge_baldwin,14,841,2121
+s14_19_hydrant_cambridge_baldwin,19,4608,2321
+s14_19_hydrant_baldwin_magnolia,14,590,903
+s14_19_hydrant_baldwin_magnolia,19,3965,1286
+s14_19_kerb_baldwin_kirkland_e,14,457,477
+s14_19_kerb_baldwin_kirkland_e,19,3722,935
+s18_19_kerb_sumner_irvingter_n,18,3475,974
+s18_19_kerb_sumner_irvingter_n,19,3249,2853
+s18_19_kerb_sumner_irvingter_s,18,3483,1016
+s18_19_kerb_sumner_irvingter_s,19,3275,2888
+s18_19_hydrant_sumner,18,3425,952
+s18_19_hydrant_sumner,19,3193,2859
+s18_19_corner_sumner_cambridge_e,18,3538,1294
+s18_19_corner_sumner_cambridge_e,19,3442,3113
+s18_19_kerb_kirkland_divinity_e,18,2891,740
+s18_19_kerb_kirkland_divinity_e,19,2614,2892
+s18_19_hydrant_kirkland_divinity,18,2834,812
+s18_19_hydrant_kirkland_divinity,19,2589,2971
+s15_17_18_kerb_trowbridge_harvard_ne,17,4444,331
+s15_17_18_hydrant_trowbridge_harvard,15,421,1330
+s15_17_18_hydrant_trowbridge_harvard,17,4434,313
+s15_17_18_hydrant_trowbridge_harvard,18,4521,3015
+s15_17_kerb_trowbridge_massave_w,15,398,2109
+s15_17_kerb_trowbridge_massave_w,17,4307,1101
+s15_17_hydrant_putnam_green,15,479,2635
+s15_17_hydrant_putnam_green,17,4334,1628
+s15_17_hydrant_putnam_franklin,15,619,2939
+s15_17_hydrant_putnam_franklin,17,4438,1950
+s17_18_hydrant_massave_wadsworth,17,2342,336
+s17_18_hydrant_massave_wadsworth,18,2413,3073
+s17_18_kerb_harvard_remington_e,17,4018,407
+s17_18_kerb_harvard_remington_e,18,4101,3120
+s15_16_hydrant_kinnaird_bay,15,1567,3176
+s15_16_hydrant_kinnaird_bay,16,3324,966
+s15_16_hydrant_franklin_soden,15,2821,2966
+s15_16_hydrant_franklin_soden,16,4226,1858
+s15_16_kerb_hancock_kinnaird_se,15,2077,3173
+s15_16_kerb_hancock_kinnaird_se,16,3626,1373
+s16_17_hydrant_banks_stiles,16,2119,642
+s16_17_hydrant_banks_stiles,17,4279,3037
+s16_17_hydrant_banks_flagg,16,2369,170
+s16_17_hydrant_banks_flagg,17,4086,2506
+s16_17_hydrant_putnam_flagg,16,2750,375
+s16_17_hydrant_putnam_flagg,17,4509,2354
+# from seeds/gE.csv
+s19_20_hydrant_carver_howland,19,1041,1141
+s19_20_hydrant_carver_howland,20,3666,2733
+s19_20_block_gorham_myles,19,902,1667
+s19_20_block_gorham_myles,20,3117,2688
+s19_20_kerb_carver,19,1077,800
+s19_20_kerb_carver,20,4005,2738
+s19_20_lot_gorham_strip,19,957,1698
+s19_20_lot_gorham_strip,20,3098,2750
+s20_21_kerb_walkerter_end_e,20,332,1360
+s20_21_kerb_walkerter_end_e,21,1584,692
+s20_21_kerb_walkerter_end_w,20,304,1355
+s20_21_kerb_walkerter_end_w,21,1571,712
+s20_21_kerb_walker_shepard,20,451,859
+s20_21_kerb_walker_shepard,21,1188,353
+s20_24_26_hydrant_avon_martin,20,938,314
+s20_24_26_hydrant_avon_martin,24,4220,2445
+s20_24_hydrant_avon_shepard,20,926,825
+s20_24_hydrant_avon_shepard,24,4191,2976
+s20_24_block_avon_shepard,20,888,834
+s20_24_block_avon_shepard,24,4141,2985
+s20_24_block_walker_shepard,20,531,803
+s20_24_block_walker_shepard,24,3777,2953
+s20_24_26_hydrant_avon_martin,26,1132,2835
+s20_26_hydrant_martin_wright,20,1355,301
+s20_26_hydrant_martin_wright,26,1542,2764
+s20_26_block_martin_bowdoin,20,1671,322
+s20_26_block_martin_bowdoin,26,1858,2719
+s20_26_hydrant_garfield_massave,20,2437,364
+s20_26_hydrant_garfield_massave,26,2589,2613
+s20_26_hydrant_garfield_mid,20,2883,714
+s20_26_hydrant_garfield_mid,26,3096,2880
+s21_22_hydrant_brattle_mason,21,2238,2874
+s21_22_hydrant_brattle_mason,22,2651,637
+s21_22_hydrant_brattle_appian,21,3173,2863
+s21_22_hydrant_brattle_appian,22,3576,596
+s21_22_hydrant_brattle_farwell,21,3518,2991
+s21_22_hydrant_brattle_farwell,22,3934,698
+s21_22_kerb_brattle_y_junction_west,21,864,3165
+s21_22_kerb_brattle_y_junction_west,22,1361,1062
+s21_24_hydrant_shepard_mid,21,951,684
+s21_24_hydrant_shepard_mid,24,3361,2893
+s21_24_hydrant_shepard_garden,21,717,1120
+s21_24_hydrant_shepard_garden,24,2876,2836
+s21_24_block_shepard_garden,21,731,1113
+s21_24_block_shepard_garden,24,2885,2849
+s21_24_hydrant_concord,21,689,1630
+s21_24_hydrant_concord,24,2385,2983
+s22_24_hydrant_craigie_buckingham,22,436,826
+s22_24_hydrant_craigie_buckingham,24,987,2709
+s22_24_circle_craigie_bend,22,368,1155
+s22_24_circle_craigie_bend,24,655,2720
+s22_23_hydrant_sparks_brattle,22,307,1332
+s22_23_hydrant_sparks_brattle,23,2077,3197
+s22_23_hydrant_sparks_foster,22,711,1954
+s22_23_hydrant_sparks_foster,23,1359,3189
+s22_23_lot_sparks_bradbury,22,946,2215
+s22_23_lot_sparks_bradbury,23,1004,3233
+s23_24_hydrant_sparks_brewster,23,2645,2922
+s23_24_hydrant_sparks_brewster,24,643,2108
+s23_24_hydrant_sparks_highland,23,2945,2740
+s23_24_hydrant_sparks_highland,24,700,1775
+s23_24_hydrant_sparks_bend,23,3310,2532
+s23_24_hydrant_sparks_bend,24,769,1379
+s24_25_hydrant_huron_concord,24,1640,615
+s24_25_hydrant_huron_concord,25,1769,3148
+s24_25_hydrant_huron_garden,24,2586,376
+s24_25_hydrant_huron_garden,25,2744,3040
+s24_25_hydrant_huron_cutler,24,3180,300
+s24_25_hydrant_huron_cutler,25,3332,3031
+s24_26_hydrant_linnaean_walker,24,3853,1781
+s24_26_hydrant_linnaean_walker,26,618,2253
+s24_26_hydrant_linnaean_avon,24,4256,1816
+s24_26_hydrant_linnaean_avon,26,1028,2185
+s24_26_block_raymond_linnaean,24,3754,1688
+s24_26_block_raymond_linnaean,26,505,2197
+# from seeds/gF.csv
+s25_26_hydrant_raymond_upland,25,4347,2689
+s25_26_hydrant_raymond_upland,26,537,280
+s25_26_hydrant_raymond_bellevue_w,25,4166,2911
+s25_26_hydrant_raymond_bellevue_w,26,436,553
+s25_26_lotcorner_raymond_bellevue_ne,25,4233,2916
+s25_26_lotcorner_raymond_bellevue_ne,26,496,534
+s25_27_lotcorner_raymond_walden_nw,25,4470,2050
+s25_27_lotcorner_raymond_walden_nw,27,431,2315
+s25_27_lotcorner_raymond_walden_sw,25,4445,2121
+s25_27_lotcorner_raymond_walden_sw,27,432,2389
+s25_27_hydrant_raymond_walden,25,4492,2143
+s25_27_hydrant_raymond_walden,27,477,2399
+s25_27_lotcorner_raymond_upland_sw,25,4256,2667
+s25_27_lotcorner_raymond_upland_sw,27,423,2988
+s25_27_lotcorner_raymond_upland_se,25,4311,2687
+s25_27_lotcorner_raymond_upland_se,27,483,2988
+s26_27_lotcorner_upland_whittier_w,26,748,212
+s26_27_lotcorner_upland_whittier_w,27,751,2915
+s26_27_lotcorner_upland_vincent_w,26,1072,205
+s26_27_lotcorner_upland_vincent_w,27,1076,2915
+s26_27_hydrant_upland_vincent,26,1126,189
+s26_27_hydrant_upland_vincent,27,1126,2904
+s26_27_lotcorner_upland_buenavista_w,26,1638,210
+s26_27_lotcorner_upland_buenavista_w,27,1651,2926
+s26_27_hydrant_upland_buenavista,26,1645,209
+s26_27_hydrant_upland_buenavista,27,1657,2924
+s26_27_hydrant_upland_walnut,26,2075,286
+s26_27_hydrant_upland_walnut,27,2090,3014
+s26_27_hydrant_upland_porter,26,2827,358
+s26_27_hydrant_upland_porter,27,2823,3076
+s27_28_hydrant_pemberton_warwick,27,2007,531
+s27_28_hydrant_pemberton_warwick,28,3647,2623
+s27_28_lotcorner_russell_henderson_sw,27,2683,750
+s27_28_lotcorner_russell_henderson_sw,28,4302,2897
+s28_29_kerbcorner_rindge_clay_w,28,1253,179
+s28_29_kerbcorner_rindge_clay_w,29,1437,2751
+s28_29_kerbcorner_rindge_clay_e,28,1305,212
+s28_29_kerbcorner_rindge_clay_e,29,1500,2757
+s28_29_kerbcorner_rindge_montgomery_w,28,1588,391
+s28_29_kerbcorner_rindge_montgomery_w,29,1839,2800
+s28_29_lotcorner_rindge_south_stub_w,28,1643,493
+s28_29_lotcorner_rindge_south_stub_w,29,1928,2862
+s28_29_kerbcorner_rindge_reed_w,28,1930,608
+s28_29_kerbcorner_rindge_reed_w,29,2236,2847
+s28_29_hydrant_rindge_reed,28,1974,622
+s28_29_hydrant_rindge_reed,29,2279,2837
+s28_29_hydrant_sheridansq_cedar,28,2409,782
+s28_29_hydrant_sheridansq_cedar,29,2725,2781
+s28_29_hydrant_rice_mid,28,3045,715
+s28_29_hydrant_rice_mid,29,3275,2410
+s28_29_hydrant_rice_massave,28,3724,597
+s28_29_hydrant_rice_massave,29,3844,1985
+s29_30_lottip_welsh_rr,29,805,447
+s29_30_lottip_welsh_rr,30,1610,2714
+s29_30_lotcorner_welsh_blue_ne,29,647,430
+s29_30_lotcorner_welsh_blue_ne,30,1450,2689
+s29_30_trackswitch_arlington_br,29,2310,534
+s29_30_trackswitch_arlington_br,30,3110,2836
+s29_30_lotvertex_blrr_300,29,3040,722
+s29_30_lotvertex_blrr_300,30,3833,3025
+s23_25_lotcorner_vassal_walden_se,23,4385,1022
+s23_25_lotcorner_vassal_walden_se,25,611,1919
+s23_25_hydrant_vassal_walden,23,4365,1026
+s23_25_hydrant_vassal_walden,25,600,1925
+s23_31_hydrant_fayerweather_brattle,23,1496,437
+s23_31_hydrant_fayerweather_brattle,31,407,2225
+s23_31_kerbvertex_fayerweather_highland,23,2475,174
+s23_31_kerbvertex_fayerweather_highland,31,1442,2264
+s23_31_hydrant_fayerweather_gurney,23,3125,242
+s23_31_hydrant_fayerweather_gurney,31,2055,2541
+s23_31_hydrant_fayerweather_huron,23,3752,291
+s23_31_hydrant_fayerweather_huron,31,2683,2769
+s23_31_kerbcorner_fayerweather_huron_ne,23,3766,299
+s23_31_kerbcorner_fayerweather_huron_ne,31,2693,2791
+s23_34_lotcorner_mtauburn_traill_n,23,633,873
+s23_34_lotcorner_mtauburn_traill_n,34,3840,1818
+s23_34_hydrant_mtauburn_channing,23,625,1296
+s23_34_hydrant_mtauburn_channing,34,3823,2104
+s23_31_hydrant_fayerweather_brattle,34,4422,1543
+s32_33_hydrant_homer_mtauburn,32,517,429
+s32_33_hydrant_homer_mtauburn,33,601,2795
+s32_33_lotcorner_homer_mtauburn_se,32,529,416
+s32_33_lotcorner_homer_mtauburn_se,33,618,2783
+s32_33_hydrant_homer_mid,32,1173,351
+s32_33_hydrant_homer_mid,33,1269,2841
+s32_33_lotcorner_gilmore_ne,32,1514,338
+s32_33_lotcorner_gilmore_ne,33,1604,2887
+s32_33_lotcorner_gilmore_se,32,1520,418
+s32_33_lotcorner_gilmore_se,33,1598,2967
+s31_32_hydrant_larch_huron,31,2603,386
+s31_32_hydrant_larch_huron,32,2960,2400
+s31_32_kerbvertex_larch_e,31,2058,342
+s31_32_kerbvertex_larch_e,32,2420,2449
+s31_32_kerbvertex_larch_w,31,1617,430
+s31_32_kerbvertex_larch_w,32,2000,2595
+# from seeds/gG.csv
+s29_35_kerb_clifton_harvey,29,667,712
+s29_35_kerb_clifton_harvey,35,3112,642
+s29_35_kerb_clifton_dudley,29,682,1622
+s29_35_kerb_clifton_dudley,35,3199,935
+s29_35_kerb_clifton_rindge,29,697,2686
+s29_35_kerb_clifton_rindge,35,3298,1281
+s29_35_kerb_jackson_rindge,29,1043,2717
+s29_35_kerb_jackson_rindge,35,3416,1257
+s28_35_kerb_bolton_loop_nw,28,522,1592
+s28_35_kerb_bolton_loop_nw,35,3673,1744
+s28_35_kerb_bolton_loop_sw,28,362,1925
+s28_35_kerb_bolton_loop_sw,35,3707,1863
+s28_35_kerb_sherman_bolton_se,28,962,2046
+s28_35_kerb_sherman_bolton_se,35,3878,1748
+s28_35_building_house_rr,28,572,1120
+s28_35_building_house_rr,35,3572,1618
+s25_35_block_alpine_concord,25,1075,397
+s25_35_block_alpine_concord,35,3543,2758
+s25_35_block_chilton_field,25,1661,523
+s25_35_block_chilton_field,35,3682,2611
+s25_35_lot_okeefe_rear,25,3859,1179
+s25_35_lot_okeefe_rear,35,4246,2097
+s25_35_lot_hewes_city_corner,25,4105,1245
+s25_35_lot_hewes_city_corner,35,4307,2038
+s31_35_kerb_chilton_vassal,31,3822,2858
+s31_35_kerb_chilton_vassal,35,3541,3058
+# --- notes and removed rows from seam checks ---
+# bad: hydrant drawn 10 px apart relative to the Berkshire St kerbs on 12 and 13 (kerbs agree within 2 px); replaced by kerb lines (seam check) s12_13_hydrant_berkshire_marney_se,12,458,2687  [gA]
+# bad: hydrant drawn 10 px apart relative to the Berkshire St kerbs on 12 and 13 (kerbs agree within 2 px); replaced by kerb lines (seam check) s12_13_hydrant_berkshire_marney_se,13,4309,2158  [gA]
+# bad: plate 9 read 15 px north of the corner, on the side line (seam check) s9_12_13_lotcorner_berkshire_hardwick_ne,9,1278,900  [gA]
+# bad: 35 px along Sixth St from plate 7 hydrant while kerbs agree (seam check) s1_7_hydrant_sixth,1,1658,617  [gB]
+# bad: 35 px along Sixth St from plate 7 hydrant while kerbs agree (seam check) s1_7_hydrant_sixth,7,4601,617  [gB]
+# bad: plate 1 draws it in the street, plate 7 at the kerb, 20 px across Main St while kerbs agree (seam check) s1_7_hydrant_main_sixth,1,1290,900  [gB]
+# bad: plate 1 draws it in the street, plate 7 at the kerb, 20 px across Main St while kerbs agree (seam check) s1_7_hydrant_main_sixth,7,4608,1013  [gB]
+# bad: lot corner drawn 12 px apart along the lot line, inconsistent with scully_s (seam check) s3_6_corner_scully_w,3,3971,863  [gB]
+# bad: lot corner drawn 12 px apart along the lot line, inconsistent with scully_s (seam check) s3_6_corner_scully_w,6,3915,2942  [gB]
+# bad: different hydrants, plate 1 one is 80 px west of plate 7 493 hydrant (seam check) s1_7_hydrant_main_railroad,1,595,495  [gB]
+# bad: different hydrants, plate 1 one is 80 px west of plate 7 493 hydrant (seam check) s1_7_hydrant_main_railroad,7,3945,1275  [gB]
+# bad: hydrant drawn 13 px apart across Mass Ave vs subway kiosk symbols (seam check) s6_8_hydrant_massave_essex,6,1712,389  [gC]
+# bad: hydrant drawn 13 px apart across Mass Ave vs subway kiosk symbols (seam check) s6_8_hydrant_massave_essex,8,649,1043  [gC]
+# bad: hydrant drawn ~15 px apart across Mass Ave vs subway kiosk symbols (seam check) s6_8_hydrant_massave_pearl,6,1967,386  [gC]
+# bad: hydrant drawn ~15 px apart across Mass Ave vs subway kiosk symbols (seam check) s6_8_hydrant_massave_pearl,8,598,1284  [gC]
+# bad: hydrant drawn ~14 px apart along Union St, corner used instead (seam check) s8_13_hydrant_hampshire_union,8,3904,2602  [gC]
+# bad: hydrant drawn ~14 px apart along Union St, corner used instead (seam check) s8_13_hydrant_hampshire_union,13,2564,2848  [gC]
+# bad: hydrant drawn ~12 px apart along Windsor St, corner+line used instead (seam check) s8_13_hydrant_hampshire_windsor,8,3794,3026  [gC]
+# bad: hydrant drawn ~12 px apart along Windsor St, corner+line used instead (seam check) s8_13_hydrant_hampshire_windsor,13,2891,3140  [gC]
+# bad: plate 20 point is the block corner, plate 18 the kerb corner (seam check) s18_20_kerb_jarvis_oxford_n,18,1483,200  [gD]
+# bad: plate 20 point is the block corner, plate 18 the kerb corner (seam check) s18_20_kerb_jarvis_oxford_n,20,1846,3082  [gD]
+# bad: corners drawn differently on 18 and 20, 34 px residual (seam check) s18_20_kerb_jarvis_oxford_s,18,1480,240  [gD]
+# bad: corners drawn differently on 18 and 20, 34 px residual (seam check) s18_20_kerb_jarvis_oxford_s,20,1842,3129  [gD]
+# bad: plate 18 block corner paired with plate 20 kerb corner; replaced by hydrant (seam check) s18_20_kerb_jarvis_massave_n,18,317,577  [gD]
+# bad: plate 18 block corner paired with plate 20 kerb corner; replaced by hydrant (seam check) s18_20_kerb_jarvis_massave_n,20,793,2318  [gD]
+# bad: plate 22 hydrant 40 px along street from where mason/appian predict, likely not the same hydrant (seam check) s21_22_hydrant_brattle_77,21,2719,2786  [gE]
+# bad: plate 22 hydrant 40 px along street from where mason/appian predict, likely not the same hydrant (seam check) s21_22_hydrant_brattle_77,22,3163,529  [gE]
+# bad: 27 and 28 draw this hydrant 32 px apart along Mass Ave while Pemberton and Mass Ave kerbs agree (seam check) s27_28_hydrant_massave_pemberton,27,2450,346  [gF]
+# bad: 27 and 28 draw this hydrant 32 px apart along Mass Ave while Pemberton and Mass Ave kerbs agree (seam check) s27_28_hydrant_massave_pemberton,28,4097,2424  [gF]
+# bad: plate 27 symbol is obscured and doubtful, 20 px off the plate 28 hydrant (seam check) s27_28_hydrant_russell_wardline,27,3087,677  [gF]
+# bad: plate 27 symbol is obscured and doubtful, 20 px off the plate 28 hydrant (seam check) s27_28_hydrant_russell_wardline,28,4741,2845  [gF]
+# bad: plate 23 reading is a lot-line corner 20 px west of the Granville Rd kerb; kerbs agree within 2-8 px (seam check) s23_25_lotcorner_lane_granville_nw,23,4536,659  [gF]
+# bad: plate 23 reading is a lot-line corner 20 px west of the Granville Rd kerb; kerbs agree within 2-8 px (seam check) s23_25_lotcorner_lane_granville_nw,25,501,1565  [gF]
+# bad: block corner south of Vassal Lane drawn 18 px lower on 23 than on 25 while the lane north kerb agrees within 2 px (seam check) s23_25_lotcorner_lane_walden_w,23,4379,936  [gF]
+# bad: block corner south of Vassal Lane drawn 18 px lower on 23 than on 25 while the lane north kerb agrees within 2 px (seam check) s23_25_lotcorner_lane_walden_w,25,578,1851  [gF]
+# bad: plate 34 hydrant 15 px along Mt Auburn from plate 23 while the corner curve and Elmwood kerbs agree (seam check) s23_34_hydrant_elmwood_mtauburn,23,512,436  [gF]
+# bad: plate 34 hydrant 15 px along Mt Auburn from plate 23 while the corner curve and Elmwood kerbs agree (seam check) s23_34_hydrant_elmwood_mtauburn,34,3762,1509  [gF]
+# bad: plate 34 hydrant sits 9 px further from the Elmwood kerb than on 23 while the kerbs agree within 3 px; replaced by s23_34_line_elmwood_* (seam check) s23_34_hydrant_elmwood_mid,23,965,426  [gF]
+# bad: plate 34 hydrant sits 9 px further from the Elmwood kerb than on 23 while the kerbs agree within 3 px; replaced by s23_34_line_elmwood_* (seam check) s23_34_hydrant_elmwood_mid,34,4072,1532  [gF]
+# bad: 26 px along Brattle from where the fayerweather_brattle hydrant (agreed by 23, 31, 34) puts plate 34; 34 draws this corner differently (seam check) s31_34_hydrant_brattle_lakeview,31,402,1744  [gF]
+# bad: 26 px along Brattle from where the fayerweather_brattle hydrant (agreed by 23, 31, 34) puts plate 34; 34 draws this corner differently (seam check) s31_34_hydrant_brattle_lakeview,34,4342,1269  [gF]
+# bad: plate 34 draws the Lake View Ave stub at a different angle than plate 31 (seam check) s31_34_lotcorner_brattle_lakeview_n,31,414,1764  [gF]
+# bad: plate 34 draws the Lake View Ave stub at a different angle than plate 31 (seam check) s31_34_lotcorner_brattle_lakeview_n,34,4352,1280  [gF]
+# bad: plate 34 draws the Lake View Ave stub at a different angle than plate 31 (seam check) s31_34_lotcorner_brattle_lakeview_s,31,416,1832  [gF]
+# bad: plate 34 draws the Lake View Ave stub at a different angle than plate 31 (seam check) s31_34_lotcorner_brattle_lakeview_s,34,4364,1322  [gF]
+# bad: plate 34 draws the Lexington Ave stub differently, 30 px across Brattle from plate 31 (seam check) s31_34_lotcorner_brattle_lexington_n,31,410,1259  [gF]
+# bad: plate 34 draws the Lexington Ave stub differently, 30 px across Brattle from plate 31 (seam check) s31_34_lotcorner_brattle_lexington_n,34,4228,942  [gF]
+# bad: rows sit 40 px off the hydrant symbol on both plates; re-picked as s27_28_hydrant_russell_massave_b (seam check) s27_28_hydrant_russell_massave,27,2700,795  [gF]
+# bad: rows sit 40 px off the hydrant symbol on both plates; re-picked as s27_28_hydrant_russell_massave_b (seam check) s27_28_hydrant_russell_massave,28,4310,2943  [gF]
+# bad: corners misread, 35 block outline crude; replaced by s25_35_block_alpine_chilton_centre (seam check) s25_35_block_chilton_concord,25,1155,665  [gG]
+# bad: corners misread, 35 block outline crude; replaced by s25_35_block_alpine_chilton_centre (seam check) s25_35_block_chilton_concord,35,3644,2778  [gG]
+# bad: 35 corner misread by ~15 px in y; replaced by s25_35_block_alpine_chilton_centre (seam check) s25_35_block_alpine_field,25,1571,279  [gG]
+# bad: 35 corner misread by ~15 px in y; replaced by s25_35_block_alpine_chilton_centre (seam check) s25_35_block_alpine_field,35,3585,2600  [gG]
+# bad: 35 row on east kerb corner, 25 row west kerb; replaced by s25_35_line_chilton (seam check) s25_35_kerb_chilton_vassal,25,285,952  [gG]
+# bad: 35 row on east kerb corner, 25 row west kerb; replaced by s25_35_line_chilton (seam check) s25_35_kerb_chilton_vassal,35,3573,3061  [gG]
+# bad: 35 row is on a lot corner ~40 px SW of the Raymond kerb; 27-35 now tied by s27_35_rr_fitchburg_s (seam check) s27_35_kerb_raymond_richdale,27,440,1083  [gG]
+# bad: 35 row is on a lot corner ~40 px SW of the Raymond kerb; 27-35 now tied by s27_35_rr_fitchburg_s (seam check) s27_35_kerb_raymond_richdale,35,4368,1741  [gG]
+# bad: 35 does not draw this lot; 35 row on another outline (seam check) s27_35_lot_14026_richdale_w,27,312,985  [gG]
+# bad: 35 does not draw this lot; 35 row on another outline (seam check) s27_35_lot_14026_richdale_w,35,4318,1736  [gG]
+# bad: y reading contradicts Vassal profile (35 is 18 px south, row says 6 px north); replaced by s31_35_line_vassal_e (seam check) s31_35_kerb_vassal_lakeview,31,4500,1728  [gG]
+# bad: y reading contradicts Vassal profile (35 is 18 px south, row says 6 px north); replaced by s31_35_line_vassal_e (seam check) s31_35_kerb_vassal_lakeview,35,3085,3027  [gG]
+# --- added in seam checks ---
+s9_12_13_lotcorner_berkshire_hardwick_ne,9,1275,915
+s9_12_lotcorner_hardwick_portland_nw,9,1697,888
+s9_12_lotcorner_hardwick_portland_nw,12,828,3038
+s7_9_hydrant_broadway_portland_sw,7,2582,293
+s7_9_hydrant_broadway_portland_sw,9,1890,3171
+s1_7_hydrant_main_448,1,929,767
+s1_7_hydrant_main_448,7,4273,1222
+s8_13_corner_union_railroad,8,3894,2596
+s8_13_corner_union_railroad,13,2548,2866
+s8_13_corner_windsor_railroad,8,3779,3039
+s8_13_corner_windsor_railroad,13,2894,3149
+s14_15_corner_broadway_maple_e,14,2850,3092
+s14_15_corner_broadway_maple_e,15,2583,315
+s14_15_corner_broadway_maple_w,14,2792,3094
+s14_15_corner_broadway_maple_w,15,2529,317
+s6_8_kiosk_massave_601,6,1761,392
+s6_8_kiosk_massave_601,8,623,1091
+s6_8_kiosk_massave_579,6,1859,391
+s6_8_kiosk_massave_579,8,603,1184
+s6_8_kiosk_massave_600,6,1806,496
+s6_8_kiosk_massave_600,8,513,1118
+s6_8_kiosk_massave_588,6,1858,495
+s6_8_kiosk_massave_588,8,505,1165
+s18_20_21_hydrant_massave_jarvis,18,302,573
+s18_20_21_hydrant_massave_jarvis,20,870,2318
+s18_20_21_hydrant_massave_jarvis,21,2641,547
+s18_19_hydrant_oxford_jarvis,18,1503,250
+s18_19_hydrant_oxford_jarvis,19,1120,3048
+s17_21_station_oval_harvard_sq,17,1549,263
+s17_21_station_oval_harvard_sq,21,4520,2616
+s18_21_corner_buryingground_ne,18,1289,2363
+s18_21_corner_buryingground_ne,21,4003,2030
+s17_21_corner_brattle_bldg_sw,17,1259,436
+s17_21_corner_brattle_bldg_sw,21,4296,2842
+s17_22_hydrant_mtauburn_eliot,17,694,925
+s17_22_hydrant_mtauburn_eliot,22,4304,1167
+s17_22_hydrant_murray_n,17,638,1658
+s17_22_hydrant_murray_n,22,4510,1830
+s20_21_corner_chauncy_w,20,593,1658
+s20_21_corner_chauncy_w,21,1953,554
+s27_28_hydrant_russell_massave_b,27,2744,792
+s27_28_hydrant_russell_massave_b,28,4356,2935
+s25_35_block_alpine_chilton_centre,25,1375,470
+s25_35_block_alpine_chilton_centre,35,3610,2685

@@ -1,0 +1,164 @@
+# Atlas stitching project. Every key is described in the skill's
+# references/config.md. Positions are scan pixels unless noted.
+
+# Plates to stitch: a range string ("1-16", "1-5,7") or a list.
+plates = "1-35"
+
+# The plate whose pixel coordinates are the mosaic frame. Pick one near the
+# middle of the atlas.
+anchor = 18
+
+# Plate pairs that share a seam, read from the atlas's index map.
+# Every pair listed here is checked by validate and in the seam checks.
+adjacency = [
+  [1, 2],
+  [1, 7],
+  [1, 9],
+  [1, 10],
+  [2, 3],
+  [2, 6],
+  [2, 7],
+  [3, 4],
+  [3, 5],
+  [3, 6],
+  [4, 5],
+  [5, 6],
+  [5, 16],
+  [6, 7],
+  [6, 8],
+  [6, 15],
+  [6, 16],
+  [7, 8],
+  [7, 9],
+  [8, 13],
+  [8, 14],
+  [8, 15],
+  [9, 10],
+  [9, 12],
+  [9, 13],
+  [10, 11],
+  [10, 12],
+  [11, 12],
+  [12, 13],
+  [13, 14],
+  [14, 15],
+  [14, 18],
+  [14, 19],
+  [15, 16],
+  [15, 17],
+  [15, 18],
+  [16, 17],
+  [17, 18],
+  [17, 21],
+  [17, 22],
+  [18, 19],
+  [18, 20],
+  [18, 21],
+  [19, 20],
+  [20, 21],
+  [20, 24],
+  [20, 26],
+  [21, 22],
+  [21, 24],
+  [22, 23],
+  [22, 24],
+  [23, 24],
+  [23, 25],
+  [23, 31],
+  [23, 34],
+  [24, 25],
+  [24, 26],
+  [25, 26],
+  [25, 27],
+  [25, 35],
+  [26, 27],
+  [27, 28],
+  [27, 35],
+  [28, 29],
+  [28, 35],
+  [29, 30],
+  [29, 35],
+  [30, 35],
+  [31, 32],
+  [31, 34],
+  [31, 35],
+  [32, 33],
+  # [32, 35] and [33, 35] meet only across Fresh Pond water; nothing drawn on both.
+]
+
+[scans]
+dir = "scans"              # relative to this file, or absolute
+pattern = "plate-{n}.jpg"  # {n} is the plate number plus offset
+offset = 0
+
+[content]
+rule = "colour"            # "colour" for hand-coloured atlases, "frame" for uncoloured
+min_saturation = 70
+min_value = 120
+
+[fit]
+affine_weight = 1000       # 0 = pure similarity
+correction_radius = 300    # px, mosaic frame
+
+[render]
+scale = 0.1
+quality = 90
+out = "mosaic.jpg"
+
+# Per-plate overrides, in that plate's scan pixels:
+# [plate.3]
+# scan = "odd-name.jpg"                  # explicit scan file
+# frame = [210, 180, 4790, 3260]         # manual frame box
+# add_content = [[3440, 1180, 4600, 2700]]
+# remove_content = [[0, 0, 900, 400]]
+
+[plate.13]
+# Cambridge Field: uncoloured park touching Berkshire St; bands follow the street's diagonal.
+add_content = [[3440, 1180, 4460, 1400], [3440, 1400, 4400, 1600], [3440, 1600, 4340, 1800], [3440, 1800, 4280, 2000], [3440, 2000, 4220, 2200], [3440, 2200, 4160, 2400], [3440, 2400, 4095, 2620]]
+
+[plate.2]
+# George Purrington Jr. lot east of Lansdowne St (uncoloured, touches the page edge); bands follow Lansdowne St.
+add_content = [[984, 150, 1437, 200], [780, 200, 1437, 250], [576, 250, 1437, 300], [372, 300, 1437, 500], [483, 500, 1437, 650], [591, 650, 1300, 795]]
+
+[plate.5]
+# Erie St and the R.H. Dana lot west of Sidney St, which plate 3's blank paper covered.
+add_content = [[4195, 1500, 4425, 1750], [4262, 1750, 4492, 2056]]
+
+[plate.35]
+# 300 ft/in overview: its faded colouring barely counts as content, so claim the
+# whole frame, then give back the areas drawn at 100 ft/in by 25, 27-31.
+add_content = [[400, 285, 4695, 3145]]
+remove_content = [
+  [2560, 272, 2900, 800],    # 30 (incl. Alewife Brook strip inside 30's frame)
+  [2900, 272, 3100, 760],    # 30 down to its frame bottom (B&M Arlington Br.)
+  [3100, 272, 3400, 700],    # 30
+  [3400, 272, 4125, 450],    # 30
+  [3050, 450, 4708, 950],    # 29
+  [3180, 950, 4708, 1300],   # 29 east of Clifton St, 28 north
+  [3480, 1250, 4708, 1950],  # 28 (incl. Catholic cemetery)
+  [3750, 1950, 4708, 2100],  # 28 south edge, 27
+  [4250, 1000, 4708, 2400],  # 27
+  [4000, 2100, 4708, 2300],  # 25 (A.H. Hewes lots)
+  [3800, 2300, 4708, 2600],  # 25
+  [3470, 2530, 4708, 3156],  # 25 from Alpine St east
+  [2950, 3060, 3800, 3156],  # 31 south of Vassal Lane
+]
+
+[plate.21]
+# Cambridge Common up to the west kerb of Mass Ave, which plate 18's blank paper covered.
+add_content = [[2700, 1092, 2848, 1262], [2740, 1226, 2931, 1407], [2780, 1359, 3014, 1553], [2820, 1497, 3083, 1650], [2850, 1585, 3140, 1796]]
+
+[plate.18]
+# Public Library grounds between Irving St and Trowbridge St, which plate 14's blank paper covered.
+add_content = [[4380, 1250, 4600, 1900], [400, 565, 600, 700], [600, 498, 800, 650], [800, 432, 1000, 600], [1000, 365, 1200, 550], [1200, 298, 1400, 500]]   # library; Harvard side of Jarvis St
+# Plate 18's top frame line inside Jarvis Field (plate 20's ground), north of Jarvis St.
+remove_content = [[800, 150, 1000, 330], [1000, 150, 1200, 275]]
+
+[plate.15]
+# South row of lots above Kinnaird St, which plate 16's blank paper covered.
+add_content = [[1232, 3000, 1600, 3150], [1600, 2950, 1990, 3110]]
+frame = [344, 264, 4624, 3175]   # detected bottom (3120) cut off the lots above Kinnaird St
+
+[plate.20]
+# Jarvis Field playground (uncoloured, touches Jarvis St); bands follow Jarvis St.
+add_content = [[1100, 2150, 1200, 2490], [1200, 2150, 1350, 2572], [1350, 2150, 1500, 2690], [1500, 2150, 1650, 2808], [1650, 2150, 1800, 2925], [1800, 2150, 2050, 3000]]
