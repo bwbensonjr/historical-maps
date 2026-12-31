@@ -1,0 +1,138 @@
+# Atlas stitching project. Every key is described in the skill's
+# references/config.md. Positions are scan pixels unless noted.
+
+# Plates to stitch: a range string ("1-16", "1-5,7") or a list.
+plates = "1-36"
+
+# The plate whose pixel coordinates are the mosaic frame. Pick one near the
+# middle of the atlas.
+anchor = 15
+
+# Plate pairs that share a seam, read from the atlas's index map.
+# Every pair listed here is checked by validate and in the seam checks.
+adjacency = [
+  [1, 2],
+  [1, 3],
+  [1, 4],
+  [1, 10],
+  [1, 11],
+  [2, 3],
+  [2, 20],
+  [3, 4],
+  [3, 5],
+  [4, 5],
+  [4, 6],
+  [4, 8],
+  [4, 9],
+  [4, 10],
+  [5, 6],
+  [6, 7],
+  [6, 8],
+  [7, 8],
+  [8, 9],
+  [9, 10],
+  [10, 11],
+  [10, 12],
+  [11, 12],
+  [11, 14],
+  [11, 15],
+  [12, 13],
+  [13, 14],
+  [13, 16],
+  [14, 15],
+  [14, 16],
+  [14, 18],
+  [15, 18],
+  [15, 19],
+  [15, 20],
+  [16, 17],
+  [16, 18],
+  [16, 26],
+  [17, 18],
+  [17, 19],
+  [17, 25],
+  [17, 26],
+  [18, 19],
+  [19, 20],
+  [19, 23],
+  [19, 25],
+  [20, 21],
+  [21, 22],
+  [21, 23],
+  [21, 24],
+  [22, 24],
+  [22, 32],
+  [22, 33],
+  [22, 34],
+  [23, 24],
+  [23, 25],
+  [23, 28],
+  [24, 28],
+  [24, 31],
+  [24, 32],
+  [25, 26],
+  [25, 27],
+  [25, 28],
+  [26, 27],
+  [27, 28],
+  [27, 29],
+  [28, 29],
+  [28, 30],
+  [28, 31],
+  [29, 30],
+  [30, 31],
+  [31, 32],
+  [32, 33],
+  [33, 34],
+  [33, 35],
+  [33, 36],
+  [34, 35],
+  [35, 36],
+]
+
+[scans]
+dir = "scans"              # relative to this file, or absolute
+pattern = "plate-{n}.jpg"  # {n} is the plate number plus offset
+offset = 0
+
+[content]
+rule = "colour"            # "colour" for hand-coloured atlases, "frame" for uncoloured
+min_saturation = 70
+min_value = 120
+
+[fit]
+affine_weight = 1000       # 0 = pure similarity
+correction_radius = 300    # px, mosaic frame
+
+[render]
+scale = 0.1
+quality = 90
+out = "mosaic.jpg"
+
+# Per-plate overrides, in that plate's scan pixels:
+# [plate.3]
+# scan = "odd-name.jpg"                  # explicit scan file
+# frame = [210, 180, 4790, 3260]         # manual frame box
+# add_content = [[3440, 1180, 4600, 2700]]
+# remove_content = [[0, 0, 900, 400]]
+
+[plate.35]
+# "Sub Plan" inset (Bay State Rd / Charles River, 150 ft to the inch) over the
+# upper right; staircase along its edge, clear of the main-map railroad tracks.
+remove_content = [[3450,100,4800,410],[3500,100,4800,460],[3550,100,4800,510],[3600,100,4800,560],[3650,100,4800,610],[3700,100,4800,660],[3750,100,4800,710],[3800,100,4800,760],[3850,100,4800,810],[3900,100,4800,860],[3950,100,4800,910],[4000,100,4800,960],[4050,100,4800,1010],[4100,100,4800,1060],[4150,100,4800,1110],[4200,100,4800,1160],[4250,100,4800,1210],[4300,100,4800,1260],[4350,100,4800,1310],[4400,100,4800,1360]]
+
+[plate.32]
+# Title, compass and blank Fens paper over plate 33's map.
+remove_content = [[380, 150, 1720, 1060]]
+
+[plate.26]
+# Franklin and Blackstone Squares: pale green does not count as content.
+add_content = [[460, 2280, 1180, 3030], [1370, 2390, 1990, 3020]]
+
+[plate.15]
+# Berkeley Bldg block and Providence St lots east of Berkeley St, covered by plate 19's paper.
+add_content = [[520, 420, 1100, 1620]]
+
+[plate.18]
+# Title cartouche over plate 19's railroad tracks.
+remove_content = [[2850, 380, 3550, 700]]
