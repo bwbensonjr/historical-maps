@@ -21,12 +21,12 @@
 
 ## 4. Verify the round trip
 
-- [ ] 4.1 Move both `scans/` folders and `.dvc/cache` aside, run `dvc pull maps/Cambridge-1916/scans`, and verify only Cambridge scans return and they match the 1.1 checksums
-- [ ] 4.2 Run `dvc pull`, verify all 73 files match the 1.1 checksums with `shasum -c`, and verify `dvc status` reports everything up to date
-- [ ] 4.3 Modify one scan copy temporarily, verify `dvc status` reports the change, then `dvc checkout` to restore it and confirm the checksum matches again
-- [ ] 4.4 Clone the repo into a temporary directory, run `fnox exec -- uv run dvc pull` there (the committed `fnox.toml` supplies the key), and verify all checksums match; then remove the set-aside copies from 4.1 (keep the clone for 5.1)
+- [x] 4.1 Move both `scans/` folders and `.dvc/cache` aside, run `dvc pull maps/Cambridge-1916/scans`, and verify only Cambridge scans return and they match the 1.1 checksums
+- [x] 4.2 Run `dvc pull`, verify all 73 files match the 1.1 checksums with `shasum -c`, and verify `dvc status` reports everything up to date
+- [x] 4.3 Modify one scan copy temporarily, verify `dvc status` reports the change, then `dvc checkout` to restore it and confirm the checksum matches again
+- [x] 4.4 Clone the repo into a temporary directory, run `fnox exec -- uv run dvc pull` there (the committed `fnox.toml` supplies the key), and verify all checksums match; then remove the set-aside copies from 4.1 (keep the clone for 5.1)
 
 ## 5. Documentation
 
-- [ ] 5.1 Add a "Large files (Backblaze B2)" section to `README.md` covering install (`uv sync`), credentials (the committed `fnox.toml`, `fnox exec --` or `fnox activate`, and `fnox set` to replace the key), `dvc pull [path]`, adding scans or mosaics (`dvc add`, `git commit`, `dvc push`), `dvc status`, and the optional `dvc install` hooks; verify by following it in the 4.4 clone to fetch the Cambridge scans
-- [ ] 5.2 Remove the temporary clone, and the out-of-repo copy from 1.2 only after 4.4 passes, and note in the README that `pages.csv` lists each scan's Harvard source for re-download as a last resort
+- [x] 5.1 Add a "Large files (Backblaze B2)" section to `README.md` covering install (`uv sync`), credentials (the committed `fnox.toml`, `fnox exec --` or `fnox activate`, and `fnox set` to replace the key), `dvc pull [path]`, adding scans or mosaics (`dvc add`, `git commit`, `dvc push`), `dvc status`, and the optional `dvc install` hooks; verify by following it in the 4.4 clone to fetch the Cambridge scans
+- [x] 5.2 Remove the temporary clone, and the out-of-repo copy from 1.2 only after 4.4 passes, and note in the README that `pages.csv` lists each scan's Harvard source for re-download as a last resort
