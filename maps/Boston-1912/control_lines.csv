@@ -1,0 +1,15 @@
+# Street lines drawn on two plates: only the offset across the street
+# (along the mosaic-frame unit normal nx, ny) is constrained. Record with `line`.
+name,a,xa,ya,b,xb,yb,nx,ny
+w2_rr_track1_mid_33_34,34,3500,2485,33,3283,179,-0.3020,0.9533
+w2_agassiz_nkerb_32_33,32,1299,1846,33,4041,2530,-0.1513,0.9885
+w2_rr_green_30_31_a,31,2100,3130,30,725,2000,0.5360,0.8442
+w2_boylston_ward_line_22_24,22,3900,3123,24,517,2300,0.0814,0.9967
+s2_wareham_east_blockline,16,875,850,26,2725,580,-0.9455,0.3256
+s1_blackstone_w_sidewalk,4,3911,940,8,497,2306,-0.8572,0.5150
+s3_rr_tracks_33_35_a,33,327,933,35,3616,967,0.3469,0.9379
+s3_rr_tracks_33_35_b,33,496,807,35,3438,773,0.3469,0.9379
+s3_rr_midtrack_35_36,35,3521,900,36,937,300,0.3469,0.9379
+s1_hancock_e_sidewalk,1,884,1185,3,4408,2243,0.9848,0.1736
+s3_rr_dashed_24_28,24,4089,1106,28,711,1304,0.2588,0.9659
+s3_rr_track1_24_28,24,4383,1727,28,725,1970,0.4540,0.8910

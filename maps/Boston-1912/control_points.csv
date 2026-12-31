@@ -1,0 +1,441 @@
+# Shared features read from the scans: one row per plate that draws the feature.
+# x, y are that plate's full-resolution scan pixels. Record rows with `pick`.
+point,plate,x,y
+# group A seeds
+A_hyd_joy_myrtle_se,1,958,1839
+A_hyd_joy_myrtle_se,2,4857,1722
+A_hyd_joy_myrtle_se,3,4269,2898
+A_hyd_joy_mtvernon,1,1172,2386
+A_hyd_joy_mtvernon,2,4630,2271
+# dropped: misread stub street (Hancock line shows 16 px): A_hancock_cambridge,1,566,676
+# dropped: misread stub street (Hancock line shows 16 px): A_hancock_cambridge,3,4383,1614
+# dropped after seam check (bad scale/residual): A_hyd_hancock_myrtle,1,1184,1707
+# dropped after seam check (bad scale/residual): A_hyd_hancock_myrtle,3,4508,2814
+A_hyd_grove_phillips_sw,2,3323,615
+A_hyd_grove_phillips_sw,3,2332,2695
+A_hyd_garden_phillips_sw,2,4135,837
+A_hyd_garden_phillips_sw,3,3182,2475
+A_staniford_green_pipe,3,4340,710
+A_staniford_green_pipe,4,539,1550
+A_staniford_cambridge_pipe,3,4557,1541
+A_staniford_cambridge_pipe,4,830,2364
+A_hyd_allen_brighton,3,1896,353
+A_hyd_allen_brighton,5,1716,2762
+A_hyd_allen_spring,3,2257,376
+A_hyd_allen_spring,5,2061,2664
+A_hyd_allen_chambers,3,3635,473
+A_hyd_allen_chambers,5,3410,2326
+A_hyd_norman_smargin,4,815,913
+A_hyd_norman_smargin,5,4198,1601
+A_hyd_norman_mid,4,803,1304
+A_hyd_norman_mid,5,4289,1987
+A_hyd_norman_green,4,796,1648
+A_hyd_norman_green,5,4364,2312
+A_hyd_merrimac_portland,4,1832,658
+A_hyd_merrimac_portland,6,3026,2915
+A_hyd_warren_sq,4,2275,550
+A_hyd_warren_sq,6,3349,2586
+A_b129_corner_105,4,2102,760
+A_b129_corner_105,6,3320,2867
+A_hyd_prince_salem,6,3612,230
+A_hyd_prince_salem,7,1530,2728
+# dropped after seam check (bad scale/residual): A_hyd_prince_salem,8,1197,250
+A_hyd_prince_snowhill,6,3003,357
+A_hyd_prince_snowhill,7,1100,2250
+A_hyd_prince_lafayette,6,2479,406
+A_hyd_prince_lafayette,7,802,1827
+A_hyd_prince_west,6,1911,289
+A_hyd_prince_west,7,599,1265
+A_hyd_salem_south_end,6,4704,1910
+A_hyd_salem_south_end,8,470,1994
+# dropped after seam check (bad scale/residual): A_hanover_clark,7,2680,2915
+# dropped after seam check (bad scale/residual): A_hanover_clark,8,2279,311
+# dropped after seam check (bad scale/residual): A_north_smithpl,7,3265,3006
+# dropped after seam check (bad scale/residual): A_north_smithpl,8,2888,233
+A_clinton_merchantsrow,8,725,3065
+A_clinton_merchantsrow,9,843,186
+A_hyd_clinton_commercial,8,1700,3075
+A_hyd_clinton_commercial,9,1813,248
+A_hyd_clinton_mid,8,2148,3059
+A_hyd_clinton_mid,9,2252,264
+A_atlantic_rail_pipe,8,3058,3068
+A_atlantic_rail_pipe,9,3160,328
+A_change_state,4,4585,2600
+A_change_state,9,438,1195
+A_hyd_milk_hawley,1,4681,1669
+A_hyd_milk_hawley,10,832,1999
+A_hyd_franklin_hawley,1,4630,2481
+A_hyd_franklin_hawley,10,761,2808
+# group B seeds
+B_eliot_tremont,11,650,386
+B_eliot_tremont,14,4323,370
+B_eliot_tremont,15,4228,1540
+B_hyd_eliot_east,11,714,600
+B_hyd_eliot_east,14,4383,561
+B_hyd_hollis_tremont,14,3720,404
+B_hyd_hollis_tremont,15,3933,2100
+B_hyd_shawmut_pleasant,14,2978,450
+B_hyd_shawmut_pleasant,15,3615,2737
+# dropped: ill-defined at plate 15 frame edge: B_boylston_tremont,11,1495,322
+# dropped: ill-defined at plate 15 frame edge: B_boylston_tremont,15,4575,775
+B_hyd_lagrange_tremont,11,1027,328
+B_hyd_lagrange_tremont,15,4377,1196
+B_harrison_kneeland,11,778,2020
+B_harrison_kneeland,14,4400,1995
+B_hyd_albany_kneeland,11,774,2953
+B_hyd_albany_kneeland,14,4398,2918
+B_hyd_albany_kneeland,13,4515,302
+B_albany_kneeland,11,775,2968
+B_albany_kneeland,12,864,543
+B_albany_kneeland,14,4400,2931
+B_albany_kneeland,13,4518,318
+B_beach_albany,11,1393,2966
+B_beach_albany,12,1468,447
+B_hyd_columbia,11,2584,2922
+B_hyd_columbia,12,2630,228
+B_hyd_summer_devonshire,11,3158,3014
+B_hyd_summer_devonshire,12,3219,231
+B_utica_kneeland,13,4520,985
+B_utica_kneeland,12,978,1208
+B_blk_south_kneeland_ne,13,4430,1360
+B_blk_south_kneeland_ne,12,970,1566
+B_blk_south_kneeland_se,13,4428,1567
+B_blk_south_kneeland_se,12,998,1774
+B_rochester_albany,13,680,309
+B_rochester_albany,14,561,2886
+B_rochester_albany,16,4649,2452
+B_genesee_albany,13,898,306
+B_genesee_albany,14,771,2886
+B_lot274_box_nw,16,4568,2497
+B_lot274_box_nw,13,604,355
+B_lot274_box_sw,16,4568,2551
+B_lot274_box_sw,13,604,410
+B_florence_washington,16,4520,798
+B_florence_washington,14,565,1254
+B_florence_washington,18,3710,821
+B_rochester_harrison,16,4594,1503
+B_rochester_harrison,14,579,1939
+B_compton_shawmut,14,579,600
+B_compton_shawmut,18,3323,1309
+B_hyd_florence_washington,14,556,1283
+B_hyd_florence_washington,18,3758,777
+# dropped: eye-read intersection, replaced by s2_hyd_castle_shawmut_sw: B_castle_shawmut,14,1622,654
+# dropped: eye-read intersection, replaced by s2_hyd_castle_shawmut_sw: B_castle_shawmut,18,2541,653
+B_dover_washington,16,3730,748
+B_dover_washington,18,4279,1369
+B_decatur_washington,16,4292,785
+B_decatur_washington,18,3870,962
+B_harrison_wareham,26,2250,625
+B_harrison_wareham,16,1050,370
+B_hyd_wareham_albany,26,3652,537
+B_hyd_wareham_albany,16,449,1674
+B_rollins_harrison,17,4330,1395
+B_rollins_harrison,16,1815,692
+B_waltham_harrison,17,4330,1632
+B_waltham_harrison,16,1594,611
+B_dwight_tremont,17,1765,765
+B_dwight_tremont,18,3004,3039
+B_dwight_shawmut,17,2975,402
+B_dwight_shawmut,18,4066,2248
+B_berkeley_boylston,20,2773,3103
+B_berkeley_boylston,15,506,470
+B_berkeley_boylston,19,578,657
+B_hyd_berkeley_boylston,15,506,499
+B_hyd_berkeley_boylston,19,604,633
+B_arlington_boylston,20,3945,3103
+B_arlington_boylston,15,1698,366
+B_providence_berkeley,15,515,800
+B_providence_berkeley,19,909,648
+B_stjames_berkeley,15,515,1026
+B_stjames_berkeley,19,1132,648
+B_hyd_berkeley_prov_sj,15,582,948
+B_hyd_berkeley_prov_sj,19,1040,594
+B_stuart_berkeley,15,592,1655
+B_stuart_berkeley,19,1761,650
+B_chandler_berkeley,18,1645,2931
+B_chandler_berkeley,19,3461,641
+B_hyd_chandler_berkeley,18,1596,2844
+B_hyd_chandler_berkeley,19,3421,562
+B_appleton_berkeley,18,2133,2931
+B_appleton_berkeley,19,3952,641
+B_hyd_appleton_berkeley,18,2129,2914
+B_hyd_appleton_berkeley,19,3943,616
+B_hyd_berkeley_west,18,605,2997
+B_hyd_berkeley_west,19,2450,720
+B_hyd_ferdinand_melrose,15,1724,2612
+B_hyd_ferdinand_melrose,18,948,1878
+B_church_melrose,15,2380,2440
+B_church_melrose,18,843,1216
+# group C seeds
+C_hyd_copley_dartmouth_boylston,20,665,3152
+C_hyd_copley_dartmouth_boylston,19,620,2763
+C_hyd_copley_dartmouth_boylston,23,541,152
+C_boylston_dartmouth,20,563,3094
+C_boylston_dartmouth,19,560,2851
+C_boylston_dartmouth,21,4521,3105
+C_boylston_dartmouth,23,486,244
+C_boylston_clarendon,20,1676,3105
+C_boylston_clarendon,19,574,1738
+C_boylston_berkeley,20,2767,3105
+C_boylston_berkeley,19,580,654
+C_hyd_beacon_dartmouth,20,644,754
+C_hyd_beacon_dartmouth,21,4584,785
+C_hyd_comm_mall_dartmouth,20,479,1793
+C_hyd_comm_mall_dartmouth,21,4415,1826
+C_hyd_comm_dartmouth_se,20,638,2036
+C_hyd_comm_dartmouth_se,21,4596,2061
+C_huntington_dartmouth_main_junction,19,1121,2808
+C_huntington_dartmouth_main_junction,23,1042,204
+C_hyd_columbus_dartmouth_sw,19,3387,2866
+C_hyd_columbus_dartmouth_sw,23,3251,220
+C_hyd_columbus_dartmouth_sw,25,847,276
+C_hyd_appleton_dartmouth_sw,19,3912,2858
+C_hyd_appleton_dartmouth_sw,25,1351,431
+C_corner_warren_dartmouth_sw,19,4445,2850
+C_corner_warren_dartmouth_sw,25,1845,580
+C_columbus_sq_apex,23,4369,1953
+C_columbus_sq_apex,25,1330,2281
+C_hyd_columbus_sq_west,23,4141,1822
+C_hyd_columbus_sq_west,25,1168,2070
+C_hyd_columbus_sq_east,23,4486,1982
+C_hyd_columbus_sq_east,25,1449,2330
+C_hyd_wnewton_columbus_sw,23,4400,2310
+C_hyd_wnewton_columbus_sw,25,1264,2616
+C_hyd_exeter_boylston,21,3461,3159
+C_hyd_exeter_boylston,23,494,1302
+C_fairfield_boylston,21,2296,3159
+C_fairfield_boylston,23,470,2494
+C_hyd_beacon_hereford,22,4556,625
+C_hyd_beacon_hereford,21,557,658
+C_hyd_comm_mall_hereford,22,4556,1818
+C_hyd_comm_mall_hereford,21,571,1890
+C_hyd_boylston_hereford,22,4563,3029
+C_hyd_boylston_hereford,21,578,3077
+C_gloucester_boylston_nkerb,21,1304,3113
+C_gloucester_boylston_nkerb,24,470,971
+C_hereford_boylston_nkerb,21,523,3115
+C_hereford_boylston_nkerb,24,469,1743
+C_hyd_wnewton_stbotolph,23,3154,3004
+C_hyd_wnewton_stbotolph,24,3143,457
+C_corner_wnewton_stbotolph_nw,23,3049,2986
+C_corner_wnewton_stbotolph_nw,24,3033,429
+C_mcma_left_edge,23,2004,2950
+C_mcma_left_edge,24,2014,403
+C_hyd_wrutland_columbus,23,4615,2706
+C_hyd_wrutland_columbus,28,1509,637
+C_hyd_wrutland_west,23,3946,3058
+C_hyd_wrutland_west,28,752,696
+C_corner_rutlandsq_columbus_ne,28,1627,514
+C_corner_rutlandsq_columbus_ne,25,1411,2928
+C_hyd_tremont_rutland_se,25,2916,2994
+C_hyd_tremont_rutland_se,28,3067,717
+C_tremont_rutland_center,25,2836,2961
+C_tremont_rutland_center,28,2990,661
+C_hyd_shawmut_rutland_sw,25,4282,2879
+C_hyd_shawmut_rutland_sw,28,4429,738
+C_hyd_shawmut_rutland_sw,27,529,1175
+# dropped: hydrant drawn ~25 px apart, replaced by s2 block corner: C_hyd_warren_clarendon_nw,19,4422,1696
+# dropped: hydrant drawn ~25 px apart, replaced by s2 block corner: C_hyd_warren_clarendon_nw,17,985,1478
+C_hyd_warren_dartmouth_ne,19,4564,2762
+C_hyd_warren_dartmouth_ne,17,771,2549
+C_hyd_tremont_wdedham_se,17,1651,3024
+C_hyd_tremont_wdedham_se,25,2969,941
+C_newland_wdedham,17,2587,2970
+C_newland_wdedham,25,3898,824
+C_hyd_shawmut_wdedham_sw,17,2776,3013
+C_hyd_shawmut_wdedham_sw,25,4087,844
+C_hyd_shawmut_wdedham_sw,26,552,1457
+C_hyd_wdedham_e_of_shawmut,17,3088,3008
+C_hyd_wdedham_e_of_shawmut,26,870,1452
+C_hyd_washington_dedham_sw,17,3419,3015
+C_hyd_washington_dedham_sw,26,1190,1455
+C_harrison_dedham_center,17,4500,2949
+C_harrison_dedham_center,26,2318,1409
+C_hyd_shawmut_wbrookline_nw,25,4172,1637
+C_hyd_shawmut_wbrookline_nw,26,553,2250
+C_hyd_shawmut_wnewton_nw,25,4234,2342
+C_hyd_shawmut_wnewton_nw,26,547,2982
+C_hyd_shawmut_wnewton_nw,27,530,632
+C_hyd_harrison_enewton_nw,26,2409,2979
+C_hyd_harrison_enewton_nw,27,2390,637
+C_hyd_albany_enewton_sw,26,3728,3048
+C_hyd_albany_enewton_sw,27,3725,750
+# group D seeds
+D_mass_boylston,22,3267,3139
+D_mass_boylston,24,505,3022
+# dropped after seam check (bad scale/residual): D_hereford_dalton_boylston,22,4500,3140
+# dropped after seam check (bad scale/residual): D_hereford_dalton_boylston,24,505,1735
+D_mass_boylston,32,4497,322
+D_oreilly_triangle_w,22,1605,3150
+D_oreilly_triangle_w,32,2869,305
+D_hydrant_cgwest_comm_n,34,4495,1468
+D_hydrant_cgwest_comm_n,22,1362,1058
+# dropped after seam check (bad scale/residual): D_beacon40in_cgwest_wkerb,34,4495,1127
+# dropped after seam check (bad scale/residual): D_beacon40in_cgwest_wkerb,22,1480,712
+# dropped after seam check (bad scale/residual): D_hydrant_cgwest_comm_s,34,4498,1858
+# dropped after seam check (bad scale/residual): D_hydrant_cgwest_comm_s,22,1225,1465
+# dropped after seam check (bad scale/residual): D_ipswich_12in_kink,33,4350,291
+# dropped after seam check (bad scale/residual): D_ipswich_12in_kink,22,1363,2287
+# dropped: triangle drawn differently on 22 and 33: D_fens_triangle_apex,33,4157,496
+# dropped: triangle drawn differently on 22 and 33: D_fens_triangle_apex,22,999,2458
+D_bara_yellow_shed_se,33,1899,374
+D_bara_yellow_shed_se,34,1776,2722
+D_sec13_pinkbar_s_corner,33,1798,510
+D_sec13_pinkbar_s_corner,34,1654,2892
+D_sec13_pinkbar_n_corner,33,1847,455
+D_sec13_pinkbar_n_corner,34,1702,2834
+D_hydrant_blandford_comm,34,899,1545
+D_hydrant_blandford_comm,35,1535,140
+D_maitland_beacon,34,330,2575
+D_maitland_beacon,35,2646,570
+D_sherborn_baystate,34,932,747
+D_sherborn_baystate,35,772,185
+D_sherborn_comm_kerb,34,891,1313
+D_sherborn_comm_kerb,35,1297,185
+D_jersey_queensberry,33,2470,2740
+D_jersey_queensberry,36,3674,214
+D_hydrant_jersey_e_queensberry,33,2503,2916
+D_hydrant_jersey_e_queensberry,36,3832,289
+D_hydrant_shawmut_rutland_s,27,528,1176
+D_hydrant_shawmut_rutland_s,28,4428,738
+D_hydrant_shawmut_wconcord_n,27,526,1504
+D_hydrant_shawmut_wconcord_n,28,4428,1086
+D_hydrant_shawmut_wspringfield_n,27,516,2362
+D_hydrant_shawmut_wspringfield_n,28,4430,1948
+D_hydrant_shawmut_mass_n,27,512,2812
+D_hydrant_shawmut_mass_n,28,4436,2370
+D_mass_mall_e_of_shawmut_wend,27,602,2891
+D_mass_mall_e_of_shawmut_wend,29,835,261
+D_washington_el_mass,27,1291,2891
+D_washington_el_mass,29,1520,261
+D_harrison_mass,27,2610,2891
+D_harrison_mass,29,2872,261
+D_tremont_northampton,28,2769,2892
+D_tremont_northampton,30,2400,196
+D_hydrant_shawmut_northampton_ne,28,4548,2846
+D_hydrant_shawmut_northampton_ne,30,4179,147
+D_hotel_chester_blk_se_corner,28,4442,2847
+D_hotel_chester_blk_se_corner,30,4080,152
+D_hydrant_shawmut_mass_n,29,733,165
+D_hydrant_shawmut_northampton_ne,29,821,660
+D_mass_mall_e_of_shawmut_wend,28,4535,2450
+D_shawmut_northampton,29,775,686
+D_shawmut_northampton,30,4130,191
+D_shawmut_camden,29,780,1027
+D_shawmut_camden,30,4129,539
+D_shawmut_lenox,29,780,1581
+D_shawmut_lenox,30,4129,1104
+D_hydrant_northampton_e_of_rr,28,940,2871
+D_hydrant_northampton_e_of_rr,30,612,161
+D_mass_ave_rr_green_strip,28,839,2478
+D_mass_ave_rr_green_strip,31,4557,3099
+D_hydrant_mass_w_kerb_a,24,1129,3080
+D_hydrant_mass_w_kerb_a,32,4435,937
+# dropped: stamp placed differently, replaced by s3_mass_w_kerb_bend: D_hydrant_mass_w_kerb_b,24,2151,3082
+# dropped: stamp placed differently, replaced by s3_mass_w_kerb_bend: D_hydrant_mass_w_kerb_b,32,4422,1943
+D_hydrant_mass_w_kerb_c,24,2648,3073
+D_hydrant_mass_w_kerb_c,32,4415,2467
+D_hydrant_hemenway_gainsborough_s,32,2341,2773
+D_hydrant_hemenway_gainsborough_s,31,2727,222
+# dropped after seam check (bad scale/residual): D_westland_mass_wkerb,32,4428,2986
+# dropped after seam check (bad scale/residual): D_westland_mass_wkerb,31,4495,1422
+# seam 1-11 (Winter St)
+hyd_tremont_winter,1,3084,2933
+hyd_tremont_winter,11,4094,599
+washington_winter,1,4056,3004
+washington_winter,11,3867,1513
+# seam 2-20 (Beaver St)
+hyd_beaver_beacon_w,20,4128,590
+hyd_beaver_beacon_w,2,902,2970
+beaver_back_w,20,4146,314
+beaver_back_w,2,904,2700
+beaver_beacon_e,20,4200,598
+beaver_beacon_e,2,964,2974
+a2_hyd_hawley_franklin,10,760,2809
+a2_hyd_hawley_franklin,11,4240,2185
+# different hydrants on the two plates: a2_hyd_franklin_arch,10,1292,2782
+# different hydrants on the two plates: a2_hyd_franklin_arch,11,4158,2620
+# w2: seam 22-34 block Sec10 Blk5 corners on Charlesgate West
+w2_cgw_blk5_ne,22,1472,738
+w2_cgw_blk5_ne,34,4460,1126
+w2_cgw_blk5_se,22,1346,1092
+w2_cgw_blk5_se,34,4466,1504
+# a2: seam 10-12 (raw scan reading)
+a2_hyd_high_highstpl,10,2740,2968
+a2_hyd_high_highstpl,12,3962,1300
+# p2 reading sits in the gutter page curl, 9% off the Beaver cluster: a2_embankment_park_corner_back,20,3728,264
+# p2 reading sits in the gutter page curl, 9% off the Beaver cluster: a2_embankment_park_corner_back,2,448,2644
+# w2: seam 33-34 railroad track ends at the Charlesgate West bridge
+w2_rr_cgw_track1_end,34,4475,2487
+w2_rr_cgw_track1_end,33,4045,178
+w2_rr_cgw_track5_end,34,4475,2574
+w2_rr_cgw_track5_end,33,4045,246
+w2_rr_cgw_track1_end,22,1028,2021
+w2_rr_cgw_track5_end,22,1004,2098
+# a2: seam 1-4 (raw scan reading)
+a2_hyd_bulfinch_howard,4,1707,2492
+a2_hyd_bulfinch_howard,1,1792,406
+a2_hyd_bowdoin_cambridge_sw,4,1149,2251
+a2_hyd_bowdoin_cambridge_sw,1,1182,260
+# w2: seam 22-33 Fens pond north corners on the railroad-side kerb
+w2_fens_pond_kerb_w,22,1357,2356
+w2_fens_pond_kerb_w,33,4371,333
+w2_fens_pond_kerb_e,22,1467,2395
+w2_fens_pond_kerb_e,33,4465,333
+# w2: seam 32-33 Sanitary building in the Fens (centre of the brown rectangle)
+w2_fens_sanitary_centre,32,1235,1674
+w2_fens_sanitary_centre,33,3951,2442
+# a2: seam 4-10 (raw scan reading)
+a2_hyd_washington_state_ne,4,3990,2825
+a2_hyd_washington_state_ne,10,380,718
+# w2: seam 31-32 Boston Storage Warehouse block corner at Westland Ave / Mass Ave
+w2_westland_mass_storage_corner,31,4524,1257
+# dropped: read on kerb curve, replaced by s3_westland_storage_block_corner: w2_westland_mass_storage_corner,32,4402,2945
+w2_hyd_gainsborough_w_lot96,31,3002,634
+w2_hyd_gainsborough_w_lot96,32,2746,3031
+# w2: seam 24-31 block corners at Massachusetts Ave / Huntington Ave (Symphony Hall)
+w2_mass_hunt_ne_corner,31,4606,1912
+w2_mass_hunt_ne_corner,24,3602,2684
+w2_mass_hunt_se_corner,31,4607,2042
+w2_mass_hunt_se_corner,24,3706,2642
+w2_mass_hunt_nw_corner,31,4493,1912
+w2_mass_hunt_nw_corner,24,3654,2803
+w2_mass_hunt_sw_corner,31,4493,2042
+w2_mass_hunt_sw_corner,24,3767,2745
+w2_hyd_mass_stbotolph_nw,31,4489,2480
+w2_hyd_mass_stbotolph_nw,24,4160,2528
+# w2: seam 30-31 Camden St bridge over the Boston & Providence tracks, at the green strip
+w2_camden_bridge_green,31,3426,3112
+w2_camden_bridge_green,30,629,885
+# w2: seams 24-28, 28-31, 24-31 railroad dash-dot centreline crossing Mass Ave centreline
+w2_mass_rr_centre,28,833,2487
+w2_mass_rr_centre,31,4558,3089
+w2_mass_rr_centre,24,4672,2164
+# w2: seam 22-32 street Y-junction vertex on the Boylston ward line (green dash-dot)
+w2_boylston_y_vertex,22,2531,3135
+w2_boylston_y_vertex,32,3787,317
+s2_blk_warren_clarendon_nw_inner,17,992,1516
+s2_blk_warren_clarendon_nw_inner,19,4435,1704
+s1_north_clark_center,7,3203,3193
+s1_north_clark_center,8,2910,499
+s1_blackstone_sidewalk_kink,4,4161,1096
+s1_blackstone_sidewalk_kink,8,656,2553
+s1_hyd_portland_causeway,5,4001,734
+s1_hyd_portland_causeway,6,1818,2957
+s1_blk91_corner_portland_causeway,5,3953,721
+s1_blk91_corner_portland_causeway,6,1771,2951
+# seam 33-36 (s3): Fullerton St kerb corners at Brookline Ave (scan px, read from raw crops)
+s3_fullerton_brookline_n,33,998,1594
+s3_fullerton_brookline_n,36,1812,234
+s3_fullerton_brookline_s,33,946,1620
+s3_fullerton_brookline_s,36,1815,293
+# dropped: two different hydrants: s1_hyd_portland_e_159,5,4397,825
+# dropped: two different hydrants: s1_hyd_portland_e_159,6,2290,2853
+s1_blk198_se_sidewalk_corner,9,695,1710
+s1_blk198_se_sidewalk_corner,10,1402,622
+s2_hyd_castle_shawmut_sw,14,1536,632
+s2_hyd_castle_shawmut_sw,18,2566,734
+s3_westland_storage_block_corner,31,4519,1258
+s3_westland_storage_block_corner,32,4391,2922
+s3_mass_w_kerb_bend,24,2091,3077
+s3_mass_w_kerb_bend,32,4428,1923
