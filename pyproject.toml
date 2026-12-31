@@ -1,0 +1,14 @@
+[project]
+name = "historical-maps"
+version = "0.1.0"
+description = "Historical atlas scans and stitched maps, with large files stored in Backblaze B2"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "dvc[s3]",
+]
+
+[tool.uv]
+package = false

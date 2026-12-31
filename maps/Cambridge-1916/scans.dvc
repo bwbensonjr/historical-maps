@@ -1,0 +1,6 @@
+outs:
+- md5: 0d1e57333b89842c71f484a8e07d832d.dir
+  size: 134725599
+  nfiles: 36
+  hash: md5
+  path: scans

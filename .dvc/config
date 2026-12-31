@@ -1,0 +1,8 @@
+[cache]
+    type = "reflink,copy"
+[core]
+    analytics = false
+    remote = b2
+['remote "b2"']
+    url = s3://historical-maps/dvc
+    endpointurl = https://s3.us-east-005.backblazeb2.com
