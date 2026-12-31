@@ -439,3 +439,21 @@ s3_westland_storage_block_corner,31,4519,1258
 s3_westland_storage_block_corner,32,4391,2922
 s3_mass_w_kerb_bend,24,2091,3077
 s3_mass_w_kerb_bend,32,4428,1923
+# plate 37 (index map, 500 ft/in, full-resolution scan): park corners where the
+# kerb lines of the Public Garden and Common meet (virtual corners of rounded kerbs)
+ix_garden_nw_beacon_arlington,37,587,300
+ix_garden_nw_beacon_arlington,20,4040,695
+ix_garden_ne_beacon_charles,37,1006,490
+ix_garden_ne_beacon_charles,2,2217,3145
+ix_garden_sw_boylston_arlington,37,299,981
+ix_garden_sw_boylston_arlington,15,1770,285
+ix_garden_sw_boylston_arlington,20,4033,3014
+ix_garden_se_boylston_charles,37,731,1226
+ix_garden_se_boylston_charles,15,3226,280
+ix_common_s_boylston_tremont,37,1060,1567
+ix_common_s_boylston_tremont,15,4525,735
+ix_common_s_boylston_tremont,11,1490,198
+ix_common_ne_beacon_park,37,1973,900
+ix_common_ne_beacon_park,1,2102,2299
+ix_common_se_park_tremont,37,1948,1230
+ix_common_se_park_tremont,1,3028,2679
