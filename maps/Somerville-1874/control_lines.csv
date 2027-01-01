@@ -1,0 +1,6 @@
+# Street lines drawn on two plates: only the offset across the street
+# (along the mosaic-frame unit normal nx, ny) is constrained. Record with `line`.
+name,a,xa,ya,b,xb,yb,nx,ny
+x_bway_n_kerb_walnut,7,1722,981,8,5623,4845,-0.1564,0.9877
+x_bway_n_kerb_4500,7,904,776,8,4803,4787,-0.1736,0.9848
+x_walnut_w_kerb,7,1711,1009,8,5679,4932,-0.9848,0.1736
