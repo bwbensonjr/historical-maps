@@ -56,7 +56,7 @@ def main():
     polys = json.loads((HERE / "content_polygons.json").read_text())
     out = [BEGIN]
     for p in sorted(polys, key=int):
-        w, h = Image.open(HERE / "scans" / f"plate-{p}.jpg").size
+        w, h = Image.open(HERE / "scans-derived" / f"plate-{p}.jpg").size
         spec = polys[p] if isinstance(polys[p], dict) else {"polygon": polys[p]}
         rects = bands(spec["polygon"], w, h)
         out.append(f"[plate.{p}]\n")

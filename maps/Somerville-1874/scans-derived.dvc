@@ -1,6 +1,6 @@
 outs:
-- md5: 810c906b036cd15579fd5889a9a68fad.dir
-  size: 6744223
-  nfiles: 1
+- md5: 9bcd7fc5fb4944d9a8429f89226bec90.dir
+  size: 103309978
+  nfiles: 12
   hash: md5
   path: scans-derived
