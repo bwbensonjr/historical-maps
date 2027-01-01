@@ -1,0 +1,20 @@
+order,label,plate,image,width,height,service
+1,(seq. 1),,https://mps.lib.harvard.edu/assets/images/drs:7599387/full/full/0/default.jpg,4500,5568,https://mps.lib.harvard.edu/assets/images/drs:7599387
+2,(seq. 2),,https://mps.lib.harvard.edu/assets/images/drs:7599388/full/full/0/default.jpg,4568,5504,https://mps.lib.harvard.edu/assets/images/drs:7599388
+3,(seq. 3),,https://mps.lib.harvard.edu/assets/images/drs:7599389/full/full/0/default.jpg,8748,5580,https://mps.lib.harvard.edu/assets/images/drs:7599389
+4,(seq. 4),index,https://mps.lib.harvard.edu/assets/images/drs:7599390/full/full/0/default.jpg,4648,5488,https://mps.lib.harvard.edu/assets/images/drs:7599390
+5,(seq. 5) Plate A,1,https://mps.lib.harvard.edu/assets/images/drs:7599391/full/full/0/default.jpg,8776,5564,https://mps.lib.harvard.edu/assets/images/drs:7599391
+6,(seq. 6) Plate B-C,2,https://mps.lib.harvard.edu/assets/images/drs:7599392/full/full/0/default.jpg,8816,5596,https://mps.lib.harvard.edu/assets/images/drs:7599392
+7,(seq. 7) Plate D,3,https://mps.lib.harvard.edu/assets/images/drs:7599393/full/full/0/default.jpg,8772,5544,https://mps.lib.harvard.edu/assets/images/drs:7599393
+8,(seq. 8) Plate E,4,https://mps.lib.harvard.edu/assets/images/drs:7599394/full/full/0/default.jpg,8796,5532,https://mps.lib.harvard.edu/assets/images/drs:7599394
+9,(seq. 9) Plate F,5,https://mps.lib.harvard.edu/assets/images/drs:7599395/full/full/0/default.jpg,4704,5472,https://mps.lib.harvard.edu/assets/images/drs:7599395
+10,(seq. 10) Plate G,6,https://mps.lib.harvard.edu/assets/images/drs:7599396/full/full/0/default.jpg,8784,5564,https://mps.lib.harvard.edu/assets/images/drs:7599396
+11,(seq. 11) Plate H,7,https://mps.lib.harvard.edu/assets/images/drs:7599397/full/full/0/default.jpg,4752,5568,https://mps.lib.harvard.edu/assets/images/drs:7599397
+12,(seq. 12) Plate I,8,https://mps.lib.harvard.edu/assets/images/drs:7599398/full/full/0/default.jpg,8808,5532,https://mps.lib.harvard.edu/assets/images/drs:7599398
+13,(seq. 13) Plate J,9,https://mps.lib.harvard.edu/assets/images/drs:7599399/full/full/0/default.jpg,8812,5552,https://mps.lib.harvard.edu/assets/images/drs:7599399
+14,(seq. 14) Plate K,10,https://mps.lib.harvard.edu/assets/images/drs:7599400/full/full/0/default.jpg,8848,5564,https://mps.lib.harvard.edu/assets/images/drs:7599400
+15,(seq. 15) Plate L,11,https://mps.lib.harvard.edu/assets/images/drs:7599401/full/full/0/default.jpg,8816,5580,https://mps.lib.harvard.edu/assets/images/drs:7599401
+16,(seq. 16) Plate M,12,https://mps.lib.harvard.edu/assets/images/drs:7599402/full/full/0/default.jpg,8752,5532,https://mps.lib.harvard.edu/assets/images/drs:7599402
+17,(seq. 17),,https://mps.lib.harvard.edu/assets/images/drs:7599403/full/full/0/default.jpg,4752,5508,https://mps.lib.harvard.edu/assets/images/drs:7599403
+18,(seq. 18),,https://mps.lib.harvard.edu/assets/images/drs:7599404/full/full/0/default.jpg,4704,5532,https://mps.lib.harvard.edu/assets/images/drs:7599404
+19,(seq. 19),,https://mps.lib.harvard.edu/assets/images/drs:7599405/full/full/0/default.jpg,4488,5544,https://mps.lib.harvard.edu/assets/images/drs:7599405
