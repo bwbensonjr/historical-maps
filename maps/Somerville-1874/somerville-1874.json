@@ -1,0 +1,27 @@
+{
+ "scale": 1.0,
+ "origin": [
+  -15385.771814336895,
+  -9195.798083832196
+ ],
+ "size": [
+  31176,
+  18097
+ ],
+ "plates": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "corrections": true,
+ "note": "output pixel = scale * (mosaic-frame point - origin)"
+}

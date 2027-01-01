@@ -1,0 +1,6 @@
+outs:
+- md5: 9bcd7fc5fb4944d9a8429f89226bec90.dir
+  size: 103309978
+  nfiles: 12
+  hash: md5
+  path: scans-derived
